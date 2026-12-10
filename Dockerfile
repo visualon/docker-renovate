@@ -15,7 +15,7 @@ LABEL org.opencontainers.image.source="https://github.com/renovatebot/renovate" 
 RUN prepare-tool java gradle
 
 # renovate: datasource=node
-RUN install-tool node 26.14.0
+RUN install-tool node 26.15.0
 
 # renovate: datasource=npm
 RUN install-tool pnpm 12.27.0
