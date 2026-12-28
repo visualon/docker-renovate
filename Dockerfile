@@ -18,7 +18,7 @@ RUN prepare-tool java gradle
 RUN install-tool node 26.15.1
 
 # renovate: datasource=npm
-RUN install-tool pnpm 12.30.1
+RUN install-tool pnpm 12.31.0
 
 # renovate: datasource=dotnet-version packageName=dotnet-sdk
 RUN install-tool dotnet 10.0.405
